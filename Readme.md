@@ -1,30 +1,32 @@
+[![DeepWiki][DeepWiki_Logo]][DeepWiki_Repo] will answer your questions
+
 <table>
   <tr>
-    <th colspan=3>File as image</th>
+    <th colspan=3 align="center">File as image. And back!</th>
   </tr>
   <tr>
     <td>
       <table>
         <tr>
-          <th>Input</th>
-          <th>Output</th>
+          <th>Updated</th>
+          <td>2026-09-30</td>
         </tr>
         <tr>
-          <td>
-            any file<br>
-          </td>
-          <td>
-            <code>.png</code><br>
-            <code>.pgm</code><br>
-          </td>
+          <th>Created</th>
+          <td>2026-01</td>
         </tr>
         <tr>
+          <th>License</th>
+          <td>LGPL3</td>
+        </tr>
+        <tr>
+          <th>Code size</th>
+          <td>&lt; 60 K</td>
+        </tr>
+        <tr>
+          <th>💾</th>
           <td>
-            <code>.png</code><br>
-            <code>.pgm</code><br>
-          </td>
-          <td>
-            any file<br>
+            <a href="deploy/file_as_img"><code>file_as_img</code></a>
           </td>
         </tr>
       </table>
@@ -37,40 +39,29 @@
     <td>
       <table>
         <tr>
-          <th>Code size</th>
-          <th>💾</th>
+          <th>Input</th>
+          <th>Output</th>
         </tr>
         <tr>
-          <td align=right>60 K &gt;</td>
           <td>
-            <a href="deploy/file_as_img"><code>file_as_img</code></a>
+            any file
+          </td>
+          <td>
+            <code>.png</code><br>
+            <code>.pgm</code><br>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <code>.png</code><br>
+            <code>.pgm</code><br>
+          </td>
+          <td>
+            any file
           </td>
         </tr>
       </table>
     </td>
-  </tr>
-  <tr>
-    <table>
-      <tr>
-        <th>Updated</th>
-        <td>2026-09-30</td>
-      </tr>
-      <tr>
-        <th>Created</th>
-        <td>2026-01</td>
-      </tr>
-      <tr>
-        <th>License</th>
-        <td>LGPL3</td>
-      </tr>
-      <tr>
-        <td colspan=2 align=center>
-          <a href="https://deepwiki.com/martin-eden/Lua-BinToImg">
-            <img src="https://deepwiki.com/badge.svg">
-          </a>
-        </td>
-      </tr>
-    </table>
   </tr>
 </table>
 
@@ -155,6 +146,9 @@ Repository contains
 * [`workshop`][workshop] -- my personal Lua framework
 * [My other projects][contents]
 
+
+[DeepWiki_Logo]: https://deepwiki.com/badge.svg
+[DeepWiki_Repo]: https://deepwiki.com/martin-eden/lua_code_formatter
 
 [file_as_img]: deploy/file_as_img
 
